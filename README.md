@@ -39,7 +39,7 @@ Cobre os mercados de **resultado (W/D/L)**, **gols (Over/Under, Poisson)**, **ca
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/<seu-usuario>/europa_ligas.git
+git clone https://github.com/aactary/euro-football-ml.git
 cd europa_ligas
 ```
 
